@@ -1,0 +1,50 @@
+# Rust
+/target/
+**/*.rs.bk
+
+# Local game data / settings
+/saves/
+settings.json
+*.save
+*.sav
+
+# Secrets & credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+*.key
+credentials.json
+secrets/
+
+# Editor / agent local
+.cursor/
+.idea/
+.vscode/
+*.swp
+*~
+AgentStores/
+**/cursor_agent_stores/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Packaged installers & portable trees (publish as GitHub Release assets)
+/dist/
+*.exe
+!installer/
+*.deb
+*.AppImage
+*.zip
+*.tar.gz
+
+# Keep demo media and source assets (wav/png under assets/ and media/)
+# (zip/tar/exe/deb ignored above)

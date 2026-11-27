@@ -1,0 +1,20 @@
+[package]
+name = "quest_through_eldermere"
+version = "1.0.0"
+edition = "2021"
+description = "Quest Through Eldermere — ASCII fantasy RPG (vertical slice v1.0)"
+authors = ["Quest Through Eldermere"]
+license = "MIT"
+
+[dependencies]
+macroquad = { version = "0.4", default-features = true, features = ["audio"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rand = "0.8"
+fastrand = "2"
+
+[profile.release]
+lto = true
+codegen-units = 1
+opt-level = 3
+strip = true
