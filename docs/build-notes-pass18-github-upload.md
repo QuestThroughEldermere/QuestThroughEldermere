@@ -49,3 +49,7 @@ gh api repos/QuestThroughEldermere/QuestThroughEldermere --jq .permissions   # p
 git push -u origin main
 gh release create v1.0 --target main <dist installers>
 ```
+
+## Follow-up (pass 19 / QTE-25)
+
+PolyForm NonCommercial 1.0.0 added as root `LICENSE` on `main` — see `docs/build-notes-pass19-license.md`.

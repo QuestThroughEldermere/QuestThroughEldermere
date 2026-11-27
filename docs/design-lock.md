@@ -3,7 +3,7 @@
 **Living lock file** for builders. Settled rules only; adjustables marked.  
 **Companion analysis:** [`design-gap-analysis-v3.md`](./design-gap-analysis-v3.md) (current).  
 **Content pass 2:** [`design-content-pass2.md`](./design-content-pass2.md).  
-**Updated:** 2026-11-27 (Australia/Sydney) — pass 18.
+**Updated:** 2026-11-27 (Australia/Sydney) — pass 19 (license).
 
 Admin/CSS/AD/login/My Profile/DB rules are **out of scope**. Product = local Windows-installable **Rust** game; ASCII look in a **pixel window** (not a terminal). Dev folder: `C:\xampp\htdocs\QuestThroughEldermere` (not the install target).
 
@@ -222,6 +222,12 @@ Full design: `design-pass10-spells.md`.
 - Public repo: `https://github.com/QuestThroughEldermere/QuestThroughEldermere`
 - Source + docs + assets + installer scripts on `main`; `/dist` installers via Release assets (not in git).
 - No secrets in tree; `.gitignore` covers `target/`, `saves/`, `.env*`, keys, `/dist/`.
+
+
+## License (pass 19)
+
+- Project license: **PolyForm NonCommercial 1.0.0** — https://polyformproject.org/licenses/noncommercial/1.0.0
+- Full text in repo root `LICENSE`. Free to play; no product activation key. Commercial use is not a permitted purpose under this license.
 
 ## Out of scope
 

@@ -37,4 +37,4 @@ Player docs: `documentation/` (also in-game via **D**).
 
 ## License / play
 
-MIT-licensed code (`Cargo.toml`). Free install — no activation.
+Licensed under the [PolyForm NonCommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0) (see `LICENSE`). Free to install and play for permitted noncommercial purposes — no license key or activation.
