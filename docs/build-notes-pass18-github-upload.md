@@ -34,7 +34,7 @@ Optionally: `gh release create v1.0` and upload dist installers as Release asset
 | Field | Value |
 |-------|--------|
 | Branch | `main` (orphan, single root commit — no prior feature-branch history) |
-| SHA | `d145465c2dcbad0f730086dda22544f5f47a04ab` (tip of local `main`)
+| SHA | `bcbfbfb49c694c960e1f1dc224c7bca7d8ead790` (tip of local `main`)
 | Message | Pass 18: public main — source, docs, assets; no dist binaries |
 | Files | 108 (source, assets/audio, documentation, docs, installer, scripts, media demos) |
 
