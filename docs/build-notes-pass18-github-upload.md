@@ -34,7 +34,7 @@ Optionally: `gh release create v1.0` and upload dist installers as Release asset
 | Field | Value |
 |-------|--------|
 | Branch | `main` (orphan, single root commit — no prior feature-branch history) |
-| SHA | `721c5f08dfcede25dc789999a29b99611678a1b4` (includes build-notes; parent root `f6123af`) |
+| SHA | `d145465c2dcbad0f730086dda22544f5f47a04ab` (tip of local `main`)
 | Message | Pass 18: public main — source, docs, assets; no dist binaries |
 | Files | 108 (source, assets/audio, documentation, docs, installer, scripts, media demos) |
 
@@ -72,7 +72,7 @@ git remote add origin https://github.com/QuestThroughEldermere/QuestThroughElder
 
 ## Do not mark remote complete until push succeeds
 
-After write access is available, push `main` @ `721c5f0`, then optionally attach Release `v1.0` assets from local `dist\`.
+After write access is available, push `main` @ `d145465`, then optionally attach Release `v1.0` assets from local `dist\`.
 
 ## Release create attempt (also blocked)
 
