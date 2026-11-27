@@ -34,7 +34,7 @@ Optionally: `gh release create v1.0` and upload dist installers as Release asset
 | Field | Value |
 |-------|--------|
 | Branch | `main` (orphan, single root commit — no prior feature-branch history) |
-| SHA | `f6123aff7035a952dab13d1a31f3e547bc5d1518` |
+| SHA | `721c5f08dfcede25dc789999a29b99611678a1b4` (includes build-notes; parent root `f6123af`) |
 | Message | Pass 18: public main — source, docs, assets; no dist binaries |
 | Files | 108 (source, assets/audio, documentation, docs, installer, scripts, media demos) |
 
@@ -72,4 +72,13 @@ git remote add origin https://github.com/QuestThroughEldermere/QuestThroughElder
 
 ## Do not mark remote complete until push succeeds
 
-After write access is available, push `main` @ `f6123af`, then optionally attach Release `v1.0` assets from local `dist\`.
+After write access is available, push `main` @ `721c5f0`, then optionally attach Release `v1.0` assets from local `dist\`.
+
+## Release create attempt (also blocked)
+
+```
+gh release create v1.0 --repo QuestThroughEldermere/QuestThroughEldermere ...
+! Failed to create release, "workflow" scope may be required.
+```
+
+(Underlying issue remains lack of push/write on the repo for `horde-ai-project`.)
