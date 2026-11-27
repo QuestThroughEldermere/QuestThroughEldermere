@@ -11,7 +11,7 @@
 |-------|--------|
 | Branch | `main` (tracks `origin/main`) |
 | SHA | `ece405211a2165b33e82ca0b0ebf0414866b374c` |
-| Commit URL | https://github.com/QuestThroughEldermere/QuestThroughEldermere/commit/259ff1f9f6a1cd4142344f4efd685d58ca309591 |
+| Commit URL | https://github.com/QuestThroughEldermere/QuestThroughEldermere/commit/e11c166fde5d13d27756e5c8f1dd0f5742ff3cb2 |
 | Release | https://github.com/QuestThroughEldermere/QuestThroughEldermere/releases/tag/v1.0 |
 
 ### Auth used for successful push
