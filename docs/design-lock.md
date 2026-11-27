@@ -3,7 +3,7 @@
 **Living lock file** for builders. Settled rules only; adjustables marked.  
 **Companion analysis:** [`design-gap-analysis-v3.md`](./design-gap-analysis-v3.md) (current).  
 **Content pass 2:** [`design-content-pass2.md`](./design-content-pass2.md).  
-**Updated:** 2026-11-27 (Australia/Sydney) — pass 17.
+**Updated:** 2026-11-27 (Australia/Sydney) — pass 18.
 
 Admin/CSS/AD/login/My Profile/DB rules are **out of scope**. Product = local Windows-installable **Rust** game; ASCII look in a **pixel window** (not a terminal). Dev folder: `C:\xampp\htdocs\QuestThroughEldermere` (not the install target).
 
@@ -215,6 +215,13 @@ Full design: `design-pass10-spells.md`.
 - **Windows:** Inno Setup `dist\QuestThroughEldermere-Setup-v1.0.exe`; portable folder + `QuestThroughEldermere-portable-v1.0.zip`. Ships exe, `assets\`, `documentation\`, `docs\`, empty `saves\`.
 - **Linux:** portable `dist\QuestThroughEldermere-linux-portable-v1.0.tar.gz` (binary + assets/docs + `INSTALL-LINUX.txt`); optional `quest-through-eldermere_1.0.0_amd64.deb`.
 - Rebuild helpers: `scripts\build-windows-packages.bat`, `scripts\build-linux-packages.sh` (WSL/native).
+
+
+## GitHub (pass 18)
+
+- Public repo: `https://github.com/QuestThroughEldermere/QuestThroughEldermere`
+- Source + docs + assets + installer scripts on `main`; `/dist` installers via Release assets (not in git).
+- No secrets in tree; `.gitignore` covers `target/`, `saves/`, `.env*`, keys, `/dist/`.
 
 ## Out of scope
 
